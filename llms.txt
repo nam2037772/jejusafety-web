@@ -34,7 +34,7 @@
 - [옹벽블록 · 보강토 자재](https://jejusafety.kr/true) (2개 상품)
 - [경계블록 (경계석)](https://jejusafety.kr/materials/curb-block.html) (1개 상품)
 - [콘크리트 블록 · 벽돌 · 주춧돌](https://jejusafety.kr/true) (6개 상품)
-- [시멘트 · 몰탈](https://jejusafety.kr/true) (3개 상품)
+- [시멘트 · 몰탈](https://jejusafety.kr/true) (2개 상품)
 - [콘크리트 2차제품](https://jejusafety.kr/true) (13개 상품)
 
 ## 시공·납품 사례 (9건)
@@ -54,7 +54,7 @@
 - [제주 해풍 환경에서 금속 시설물 재질 고르기 — STS304 · STS316 · 용융아연도금](https://jejusafety.kr/guide/metal-material-selection.html)
 - [투수블록과 불투수블록, 무엇이 다르고 어떻게 고르나](https://jejusafety.kr/guide/permeable-vs-non-permeable-block.html)
 - [블록 주문 수량 계산 — m²당 소요량으로 잡는 법](https://jejusafety.kr/guide/block-quantity-per-m2.html)
-- [레미탈·드라이몰탈·화이트몰탈, 용도별로 고르기](https://jejusafety.kr/guide/cement-mortar-selection.html)
+- [레미탈·드라이몰탈, 용도별로 고르기](https://jejusafety.kr/guide/cement-mortar-selection.html)
 
 ## 같은 회사의 다른 채널
 - [안전용품 온라인몰](https://ainsafety.com/)
