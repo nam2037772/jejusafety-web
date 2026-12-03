@@ -588,8 +588,8 @@ a.ext::after{content:" ↗";font-size:.9em}
 .works__more .link-arrow+.link-arrow{margin-left:2em}
 .hero__actions .btn{min-height:48px}
 
-/* 메뉴 6개 + 전화번호 — 좁은 데스크톱에서 전화번호를 먼저 뺍니다 */
-@media (max-width:1180px) and (min-width:769px){
+/* 메뉴 8개 + 전화번호 — 좁은 데스크톱에서 전화번호를 먼저 뺍니다 */
+@media (max-width:1180px) and (min-width:1024px){
   .header-tel{display:none}
   .header-shop.btn-shop{padding:.45em .8em;font-size:.78rem}
   .header-util{gap:0}
@@ -613,9 +613,8 @@ a.ext::after{content:" ↗";font-size:.9em}
   .footer-biz{grid-template-columns:minmax(0,1fr)}
 }
 
-@media (max-width:768px){
-  :root{--header-h:64px}
-  body{padding-bottom:56px}          /* 모바일 하단 CTA 자리 */
+/* 메뉴가 8개라 1024px 미만에서는 햄버거 메뉴로 바꿉니다 (본문 배치는 768px 기준 그대로) */
+@media (max-width:1023px){
   .nav-toggle{display:block}
   .header-tel{display:none}
   .gnb{position:fixed;inset:0;z-index:1;
@@ -631,12 +630,17 @@ a.ext::after{content:" ↗";font-size:.9em}
   .gnb a{font-size:1.05rem;color:#e8e5e0}
   .gnb a::after{display:none}
   .gnb a[aria-current="page"]{color:#fff}
-  .mobile-cta{display:grid}
   .header-util{display:none}
   .gnb-shop{display:list-item;margin-top:.6em;padding-top:1.4em;border-top:1px solid rgba(255,255,255,.18)}
   .gnb .gnb-shop a{font-size:.92rem;color:#c8c4bd}
   /* 메뉴 링크 밑줄(::after)을 모바일에서 끄므로, 새 창 표시(↗)는 여기서 다시 켭니다 */
   .gnb .gnb-shop a::after{display:inline;content:" ↗";position:static;width:auto;height:auto;background:none}
+}
+
+@media (max-width:768px){
+  :root{--header-h:64px}
+  body{padding-bottom:56px}          /* 모바일 하단 CTA 자리 */
+  .mobile-cta{display:grid}
   .shop-note__grid{grid-template-columns:minmax(0,1fr)}
   .works__grid,.grid--2,.grid--3{grid-template-columns:minmax(0,1fr)}
   .split{grid-template-columns:minmax(0,1fr)}
