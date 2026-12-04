@@ -372,10 +372,11 @@ em{font-style:normal}
 /* ── 표 / 사양 ──────────────────────────────────────────── */
 .table-wrap{overflow-x:auto;border-top:1px solid var(--ink)}
 .table-wrap table{min-width:520px}
-th,td{padding:1.1em 1em;text-align:left;font-size:.9rem;line-height:1.75;
+th,td{padding:1em 1em;text-align:left;font-size:1.05rem;line-height:1.75;
   border-bottom:1px solid var(--line);vertical-align:top}
-th{font-weight:500;color:var(--ink);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase}
-td{color:var(--ink-2)}
+th{font-weight:500;color:var(--ink);font-size:.95rem;letter-spacing:.04em}
+tbody th{font-size:1.05rem;letter-spacing:0}
+td{color:var(--ink);font-weight:400}
 .spec-list{border-top:1px solid var(--line)}
 .spec-list div,.spec-list li{display:grid;grid-template-columns:minmax(120px,180px) 1fr;
   gap:0 1.6em;padding:1.1em 0;border-bottom:1px solid var(--line);font-size:.92rem}
@@ -549,7 +550,7 @@ label{color:var(--ink);font-weight:500}
 a.ext::after{content:" ↗";font-size:.9em}
 .bullets{border-top:1px solid var(--line)}
 /* 규격표의 항목명은 한글·단위(m², kg)라 대문자 변환을 쓰지 않습니다 */
-.table-wrap--kv th{text-transform:none;letter-spacing:.04em;font-size:.84rem;width:30%}
+.table-wrap--kv th{text-transform:none;letter-spacing:.04em;font-size:.98rem;width:30%}
 .section .wrap>.table-wrap--kv+h2{margin-top:2em}
 .bullets li{padding:1em 0 1em 1.2em;border-bottom:1px solid var(--line);position:relative;
   font-size:.95rem;line-height:1.85;color:var(--ink-2)}
